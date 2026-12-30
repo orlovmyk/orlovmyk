@@ -1,10 +1,9 @@
 
 
 <div align="center">
-    <a href="https://orlovmyk.github.io/"><b>𝄞⨾💿✮˚.⋆About me</a></b>
+    <a href="https://orlovmyk.github.io/"><b>°❀⋆.ೃ࿔*:･°❀⋆.ೃ࿔*:･ও αвσυт мє!! ۶ৎ</a></b>
 </div>
-
-
+<br>
 <div align="center">
     <a href="https://pnapple.com"><b>🍍Pineapple Of Evolution</a></b>
 </div>
