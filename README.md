@@ -1,16 +1,18 @@
-<a href="https://gitranks.com/profile/orlovmyk">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/orlovmyk/profile-card.svg?theme=dark">
-    <img src="https://gitranks.com/badge/user/orlovmyk/profile-card.svg?theme=light" alt="orlovmyk on GitRanks: profile">
-  </picture>
-</a>
-
 <div align="center">
     <a href="https://orlovmyk.github.io/"><b>°❀⋆.ೃ࿔*:･ও αвσυт мє!!!°❀⋆.ೃ࿔*۶ৎ</a></b>
 </div>
 <br>
 <div align="center">
     <a href="https://pnapple.com"><b>🍍Pineapple Of Evolution</a></b>
+</div>
+<br>
+<div>
+  <a href="https://gitranks.com/profile/orlovmyk">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/orlovmyk/profile-card.svg?theme=dark">
+    <img src="https://gitranks.com/badge/user/orlovmyk/profile-card.svg?theme=light" alt="orlovmyk on GitRanks: profile">
+  </picture>
+  </a>
 </div>
 
 
