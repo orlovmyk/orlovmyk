@@ -1,9 +1,10 @@
 <div align="center">
-    <a href="https://orlovmyk.github.io/"><b>°❀⋆.ೃ࿔*:･ও αвσυт мє!!!°❀⋆.ೃ࿔*۶ৎ</a></b>
-</div>
-<br>
-<div align="center">
-    <a href="https://pnapple.com"><b>🍍Pineapple Of Evolution</a></b>
+    <a href="https://orlovmyk.github.io/">
+      <img src="https://img.shields.io/badge/about_me-github.io-ffb000?style=flat&labelColor=16191c&logo=github&logoColor=ffb000" alt="About me">
+    </a>
+    <a href="https://pnapple.com">
+      <img src="https://img.shields.io/badge/Pineapple-of_Evolution-f5b400?style=flat&labelColor=111111" alt="Pineapple of Evolution">
+    </a>
 </div>
 <br>
 <div align="center">
@@ -20,7 +21,6 @@
       </picture>
     </a>
 </div>
-
 
 <!--
 **orlovmyk/orlovmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
