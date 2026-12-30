@@ -1,12 +1,12 @@
 
 
 <div align="center">
-    <b>𝄞⨾💿✮˚.⋆<a href="https://orlovmyk.github.io/">About me</a></b>
+    <a href="https://orlovmyk.github.io/"><b>𝄞⨾💿✮˚.⋆About me</a></b>
 </div>
 
 
 <div align="center">
-    <b>🍍<a href="https://pnapple.com">Pineapple Of Evolution</a></b>
+    <a href="https://pnapple.com"><b>🍍Pineapple Of Evolution</a></b>
 </div>
 
 
