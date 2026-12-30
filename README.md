@@ -1,6 +1,6 @@
 <div align="center">
     <a href="https://orlovmyk.github.io/">
-      <img src="https://img.shields.io/badge/about_me-github.io-ff69b4?style=flat&labelColor=16191c&logo=github&logoColor=ff69b4" alt="About me">
+      <img src="https://img.shields.io/badge/About_me-github.io-ff69b4?style=social&labelColor=16191c&logo=github&logoColor=ff69b4" alt="About me">
     </a>
 </div>
 <br>
