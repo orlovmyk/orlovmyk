@@ -1,10 +1,10 @@
 
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=orlovmyk&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+    <b>𝄞⨾💿✮˚.⋆<a href="https://orlovmyk.github.io/">About me</a></b>
 </div>
 
-<br>
+
 <div align="center">
     <b>🍍<a href="https://pnapple.com">Pineapple Of Evolution</a></b>
 </div>
