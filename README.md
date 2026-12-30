@@ -6,7 +6,7 @@
     <a href="https://pnapple.com"><b>🍍Pineapple Of Evolution</a></b>
 </div>
 <br>
-<div>
+<div align="center">
     <a href="https://gitranks.com/profile/orlovmyk">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/orlovmyk/rank.svg?by=contributions&amp;theme=dark">
