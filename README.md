@@ -1,7 +1,11 @@
 <div align="center">
     <a href="https://orlovmyk.github.io/">
-      <img src="https://img.shields.io/badge/about_me-github.io-ffb000?style=flat&labelColor=16191c&logo=github&logoColor=ffb000" alt="About me">
+      <img src="https://img.shields.io/badge/about_me-github.io-ff69b4?style=flat&labelColor=16191c&logo=github&logoColor=ff69b4" alt="About me">
     </a>
+</div>
+<br>
+<br>
+<div align="center">
     <a href="https://pnapple.com">
       <img src="https://img.shields.io/badge/Pineapple-of_Evolution-f5b400?style=flat&labelColor=111111" alt="Pineapple of Evolution">
     </a>
