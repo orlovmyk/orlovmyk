@@ -4,13 +4,6 @@
     </a>
 </div>
 <br>
-<br>
-<div align="center">
-    <a href="https://pnapple.com">
-      <img src="https://img.shields.io/badge/Pineapple-of_Evolution-f5b400?style=flat&labelColor=111111" alt="Pineapple of Evolution">
-    </a>
-</div>
-<br>
 <div align="center">
     <a href="https://gitranks.com/profile/orlovmyk">
       <picture>
